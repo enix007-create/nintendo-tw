@@ -36341,8 +36341,10 @@
     "nsuid": "70010000063787",
     "platform": "Switch",
     "name": "DRAGON BALL GEKISHIN SQUADRA",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000063787a0c1aa03e31711f19df669bf8ec6c59a/1ade654ff750d7ca4db82f3fd56afa5f/f37a71d93974a8401bb5eece68239401af9f95a5133ff557c2feaeb2e15e267b.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "cover_source": "tw_search",
+    "release_date": "2026-11-26"
   },
   "70010000037729": {
     "nsuid": "70010000037729",
@@ -37068,5 +37070,21 @@
     "name": "",
     "cover_url": "",
     "hk_checked": true
+  },
+  "70010000133632": {
+    "nsuid": "70010000133632",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000141500": {
+    "nsuid": "70010000141500",
+    "name": "我想成為影之強者！Phantom Echoes",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014150051a98ce9eb6711f1b80a5dd160c8b0f9/f9ee48e6c1a119ba986c289f46119da0/c47f17a26e32733fe2efe03f43d2c65ed51f1c95dc7b8066be166e1f7aa97c02.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2027-05-13"
   }
 }
