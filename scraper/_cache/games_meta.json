@@ -37103,8 +37103,10 @@
     "nsuid": "70010000133632",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000013363295c5a931ef5511f18d0561a933549a20/748f739b3b88aa7c17b25f6d059987c3/f213188426f3ad569e746674d946949e51f6e5c56ffd3fd87d4fbefea6ec16b5.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000141500": {
     "nsuid": "70010000141500",
@@ -37596,8 +37598,10 @@
     "nsuid": "70010000133070",
     "platform": "Switch",
     "name": "Fate/EXTRA Record",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000013307099cf2857ef5511f1910fd78dde8e9deb/f75823e0dc8fe6f18def81ebc21e6cc1/10f80d43c3ebe297837658ffb1c2e78cc72438400fcacbf6418df187d9ed3404.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000133079": {
     "nsuid": "70010000133079",
@@ -37677,5 +37681,49 @@
     "cover_source": "tw_search",
     "platform": "Switch 2",
     "release_date": "2026-12-09"
+  },
+  "70010000110108": {
+    "nsuid": "70010000110108",
+    "platform": "Switch",
+    "name": "4PGP - Nintendo Switch 2 Edition",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000076695": {
+    "nsuid": "70010000076695",
+    "platform": "Switch",
+    "name": "Ravenswatch",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000097433": {
+    "nsuid": "70010000097433",
+    "platform": "Switch",
+    "name": "4PGP",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000134702": {
+    "nsuid": "70010000134702",
+    "platform": "Switch",
+    "name": "Fate/EXTRA Record",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000134711": {
+    "nsuid": "70010000134711",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000142146": {
+    "nsuid": "70010000142146",
+    "name": "Alphadia F - Nintendo Switch 2 Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142146b9516d93ef5511f1a7e66f7e74b88392/381d4b4a20f81e2ba6cc10d242b89d0e/36994aacf2b2a414b7f0d546c23719ff0d917ffa10db617d19492a7b49a880ba.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2026-12-11"
   }
 }
