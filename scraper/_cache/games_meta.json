@@ -37121,8 +37121,10 @@
     "nsuid": "70010000123587",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000123587745beb80f40c11f1b04d85ccad6ac7f4/3cfd0592389cf123be5742c25c2b2f56/0426dfaf1e2a1e822d6310f61e7641c449b9376ee80505c9dd94a95dde303d41.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000135639": {
     "nsuid": "70010000135639",
@@ -37686,8 +37688,10 @@
     "nsuid": "70010000110108",
     "platform": "Switch",
     "name": "4PGP - Nintendo Switch 2 Edition",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001101085c922af9f01e11f1aac71ba6633f1b36/d3f7ec4dc56bd24614fc440d6497df06/ebb1a64c7a6760eaafeac1c4f0347eb919d21c9ad13366ab7bae9dc78529ddff.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "cover_source": "tw_search",
+    "release_date": "2026-12-10"
   },
   "70010000076695": {
     "nsuid": "70010000076695",
@@ -37744,8 +37748,10 @@
     "nsuid": "70010000119720",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000119720574dd716f40c11f1a272050060d191fe/977dfdc49eb5a5e4d310d529ccd33c22/bc63733f20a9f6e17e3ee9cc07853d0631b51745b2448cd8f87d3e44fe0c216b.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000119726": {
     "nsuid": "70010000119726",
@@ -37765,8 +37771,10 @@
     "nsuid": "70010000125442",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000012544268a225b9f40c11f190681b62cc81c2ac/00c1346ba8a7b334fb316ed043026dac/826f9a76346861c2757dd4811efcd0088491ccd7863c9e2fa0a9c6420b4e7f9e.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000125446": {
     "nsuid": "70010000125446",
@@ -37785,9 +37793,13 @@
   "70010000129556": {
     "nsuid": "70010000129556",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "BatteryNote",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000129556d1789afcf40c11f1a31b1b62cc81c2ac/e9aff4a5324742d93e02b4db0540722c/f81acca1fd4f7e5a7abb2c091816826df0af6a82cccaa4afc916ae040e28a67c.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2027-02-04"
   },
   "70010000130322": {
     "nsuid": "70010000130322",
@@ -37809,8 +37821,10 @@
     "nsuid": "70010000129383",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000012938397b9f48df40c11f1af7959fd8c36c59f/8d92664855b4d49abc371e47c61c769b/05310903fa89cd40e2f285aaa2b8459b33dd2cf3f52010aeaf3263c876ef8b17.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000123356": {
     "nsuid": "70010000123356",
@@ -37832,5 +37846,326 @@
     "name": "",
     "cover_url": "",
     "hk_checked": true
+  },
+  "70010000141612": {
+    "nsuid": "70010000141612",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141612990c6a6af40c11f1a57f5b2515411014/f5a75f260144f40febe75544b7d55827/492bf3af8c77d46c093c5d28a36709801b1b4c73dad1b58f709352e02e2e9895.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "meccha Hiragana",
+    "hk_checked": true
+  },
+  "70010000140509": {
+    "nsuid": "70010000140509",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014050965a1c94ff40c11f1bfe8dfd8fb9e5c7e/87489a3083e723ebeb53a63a677d1c65/f8843def3b8cf26dcc5b1f050491a1152d2cf88fcbf56c82b574d5e4af2ba95e.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "超可愛！盛夏海灘女孩拼圖",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000143609": {
+    "nsuid": "70010000143609",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014360999aa6745f40c11f1a047d78318db5b10/3b4997bb960ae8b562cad59567753675/0272acb4e59dba97de4a1b095ec3d36f0f8194aabd2d9beded34247d7f8d2946.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Colorail",
+    "hk_checked": true
+  },
+  "70010000146352": {
+    "nsuid": "70010000146352",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146352c915b36ef40c11f18b30d78318db5b10/a6c7bd9ebc0ee2d599262a970dc84d53/01f08166988fe5e0e41a8ac0de9d4c1c974ffd2c8e0e995bd2e63c0b634182a5.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Air Gun Shooter",
+    "hk_checked": true
+  },
+  "70010000143025": {
+    "nsuid": "70010000143025",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143025c4a7d644f40c11f18ac71b62cc81c2ac/d311cb32f8ab0dc204a457f33498c77d/e6b4a6df3781e16b89474b725c6d7131de24a211344f7d704c35b83f66d69d54.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "捏捏樂工坊",
+    "hk_checked": true
+  },
+  "70010000136377": {
+    "nsuid": "70010000136377",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000136377c005726cf40c11f1926785ccad6ac7f4/f91ef61a6d9e90d1bbdcb4d5918ade14/f0fc2f6b52d63e906b91dc8bc4d1f7e7662389c07fc94df235cdb6fa06f2fd43.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Odyssey Garden Simulator",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000135331": {
+    "nsuid": "70010000135331",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001353319e255d39f40c11f1a48959fd8c36c59f/60825c5be0a9f61c282acff596e71512/fee0ad729ea173b5c44e7287155a7c38b72866b3ca62cf05281b8538f2741457.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Fantasy of Eden",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000144023": {
+    "nsuid": "70010000144023",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014402371f4b447f40c11f1912059fd8c36c59f/9e2af84a9a85a23e38c6d241909652d9/9e22fc3cc97eb31d088d4d95342dd58e80fba0ac580c19867a2f9241245f4acd.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Leaf Away: Cozy Cleanup",
+    "hk_checked": true
+  },
+  "70010000139790": {
+    "nsuid": "70010000139790",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000139790b96a5bcaf40c11f1994285ccad6ac7f4/408a4106778abdf5ea29c19fe28559e7/207c7237c9a3dc0bbbefb387b5acd913b1a00a55cbb95dac2374cd08d2ce0fad.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Haul Yeah!",
+    "hk_checked": true
+  },
+  "70010000144097": {
+    "nsuid": "70010000144097",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000144097c5511c0df40c11f1a373e1983106de7e/8e034a5b2be6eae3b53886c28e2540b9/83a6eb7b0c1b81f820d0a56bfcb80b11d5b274cddd76d378d2f18e0b33f91bce.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "手足無措女友 讓人想一直看著的旋轉照片拼圖",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000142859": {
+    "nsuid": "70010000142859",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001428597ebf43c5f40c11f1ae69a3e8622b53ff/6a5cf113b15f00d41930127663e84985/380597d1945f4730e7533ffda5b1c5707a7049ee0f68f87dcf6663c608fe71a1.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Spore Wars",
+    "hk_checked": true
+  },
+  "70010000137914": {
+    "nsuid": "70010000137914",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001379149f5477ccf40c11f19035d78318db5b10/a294331709ab71665e0a0097033cf760/a64b724baac8c18954149ee230d8ae7c13ee97f03319755d06eef8f05cf16fec.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Minigolf Brake! (迷你高爾夫：煞車！)",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000139508": {
+    "nsuid": "70010000139508",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001395086df9856df40c11f1937be1983106de7e/ddde4808388d3372ca34eeaf67ff974d/202bc306623735dbe0ab633ef9ecdda65ca4d740e35e09e3600fd4f6c75870ba.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "國旗是真是假？世界國旗知識測驗",
+    "hk_checked": true
+  },
+  "70010000142727": {
+    "nsuid": "70010000142727",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142727a34892b9f40c11f18252e1983106de7e/3c0f178372eb33ebd0489f22de7a7758/2be95ff41ad766479ddb0bf646ab99cd06fdb323a08b102c601ac21084b45679.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Rocky Castle",
+    "name_source": "tw_search",
+    "release_date": "2026-12-17"
+  },
+  "70010000144763": {
+    "nsuid": "70010000144763",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000144763c40f5deaf40c11f1b30d59fd8c36c59f/ccea9880142495cbc45e68cbaa736279/b5a5e10ce6bc9b755a458c9cd019f17d8d2ee4bd68190f05c3acc85259abe8d5.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Neon Survivors",
+    "hk_checked": true
+  },
+  "70010000143626": {
+    "nsuid": "70010000143626",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143626e33b9f81f40c11f190de59fd8c36c59f/7c929009e4c989ae59be799969e6861f/dfb596ff94b1371d8fb9df4b84b34c3a23b01515a667295967bdee6a1c639db5.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Canyon Gliding",
+    "hk_checked": true
+  },
+  "70010000146264": {
+    "nsuid": "70010000146264",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146264a9d8c4b4f40c11f19b231b62cc81c2ac/6db3b46543440d0b68d8318619c70b04/0e2e9fcc377166615d9c85b17cee51a7c5127ea78ab5658488e876fad721882a.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "提示猜漢字！",
+    "hk_checked": true
+  },
+  "70010000141108": {
+    "nsuid": "70010000141108",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141108a4d5559bf40c11f1a327b3c49410b172/89a5b9dc603130235f0a89ce91228bb9/d2f47ff9151f241b50dbdf503783359f32412f0955f1c81e8d3c73fa90cbcf55.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "轉生成三角錐：戀愛之路 女孩篇 (Reborn as a Traffic Cone: Road to Love Girls)",
+    "hk_checked": true
+  },
+  "70010000144659": {
+    "nsuid": "70010000144659",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000144659a6cf0351f40c11f1bd1859fd8c36c59f/9fc80197d398f2ab337bd92f872bf2db/db31a29a723ae4659e5a860700c9b4b417820534e6556987d81507ee6809b9cb.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Turnip Mountain",
+    "hk_checked": true
+  },
+  "70010000141114": {
+    "nsuid": "70010000141114",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141114cb054108f40c11f1b4b15b2515411014/ca406c77ff9104d87e7c110fcbd335d7/7602552204620941c047cbfd7d6a8b710b6a226ca78b7202bc3d9dce9b3fb08a.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "轉生成三角錐：戀愛之路 男孩篇 (Reborn as a Traffic Cone: Road to Love Boys)",
+    "hk_checked": true
+  },
+  "70010000140897": {
+    "nsuid": "70010000140897",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014089787a7a68bf40c11f186f585ccad6ac7f4/29f66cec310bd7ce7bb39f9f686e5fcd/562f465b8e42da1cf9716b01ad8eab267a5609f851a2cdd073bd91008711c3ed.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "三溫暖派對型男：火熱誘惑 (Sauna Party Guys: Heat u0026 Temptation)",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000140891": {
+    "nsuid": "70010000140891",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140891dbdb74b8f40c11f1bdb01b62cc81c2ac/86e6481354b3c314f6495c0eb9557e4e/d5543344d71a65556cd255345ad37e9f2c0dcc98843bb54e1de55b49474dd080.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "三溫暖派對女孩：火熱誘惑 (Sauna Party Girls: Heat u0026 Temptation)",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000146228": {
+    "nsuid": "70010000146228",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146228aaa644dcf40c11f1b1bfa3e8622b53ff/3e2d9399d5dd33adfc016e7ca6d3da39/f926029b89afe8ed8518c059912246e5704c578ed26292ae0f7d305101cab068.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Perfect Ninja Painter",
+    "name_source": "tw_search",
+    "release_date": "2027-01-05"
+  },
+  "70010000145543": {
+    "nsuid": "70010000145543",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001455436efcb825f40c11f1a6fcc3591bf88efe/a0a8746a548dfd1ee07a565bf693d615/f214092ef4bbffb0922033778ab302756314071b8d90dc66afedf5df80f06211.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Pierogi Hero",
+    "name_source": "tw_search",
+    "release_date": "2027-01-07"
+  },
+  "70010000140436": {
+    "nsuid": "70010000140436",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140436b711024df40c11f1b32559fd8c36c59f/9d6e5412ba5fb966abae2781e921e88d/1139e89a4ef81da2fec6c74afa45a839e327a1688b94fb259e4637bd72d95fb4.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "別眨眼",
+    "hk_checked": true
+  },
+  "70010000141426": {
+    "nsuid": "70010000141426",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014142682d2cc82f40c11f1a124c3591bf88efe/2a7caac8a1e8ad2340c9a00e51f92ca9/94213ad5160953cfa6883a9f5792122ba51677c9e427bee5427b3c3459eaea1e.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "海蒂的饋贈：大山在呼喚",
+    "hk_checked": true
+  },
+  "70010000105409": {
+    "nsuid": "70010000105409",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000134493": {
+    "nsuid": "70010000134493",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000139309": {
+    "nsuid": "70010000139309",
+    "name": "Arcade Archives 2 SPACE CHASER",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000139309b9b3951ef40c11f184781b62cc81c2ac/7470641302b6bf726899b30c6a4b9b92/5952b5464fc980cb86161574eb2cd949576a5f5cbbfd20c3f121bc6eb2a14aeb.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2026-12-10"
+  },
+  "70010000139303": {
+    "nsuid": "70010000139303",
+    "name": "Arcade Archives SPACE CHASER",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001393038c239a74f40c11f1b8c1050060d191fe/6874c04f8d933d631106ec55d378f250/9d3e48d2d783442d78e18db03300b2c07b58323a1b36b9218664c7564ada4ad7.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-10"
+  },
+  "70010000142403": {
+    "nsuid": "70010000142403",
+    "name": "Dark Fantasy Girls 2",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142403bc5b98c3f40c11f18b835b2515411014/68fb48293ea8726e4f56fe4a2ea06195/b5d35183684c8847bd8f1eb49cdea064010e0c617414e8a832de4f7ae98b41e4.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-10"
+  },
+  "70010000142106": {
+    "nsuid": "70010000142106",
+    "name": "Screw Puzzle Mansion Makeover",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142106d0f2bfb5f40c11f18df3050060d191fe/7fa4c585a19dc0d1b643905a11be5891/b470bdf734679ca15cfb874c266e99ad61a7e708f2d2ded3c452b4738d20afaa.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-10"
+  },
+  "70010000139684": {
+    "nsuid": "70010000139684",
+    "name": "Hentai Puzzle Club",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001396847b914630f40c11f1b83885ccad6ac7f4/0ff9d001d3e62dd878d6cf020f1129c5/b317e12c72f51902e866d0e9c2b3cc73c0301de677172639fe2b5a8337d16d45.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-10"
+  },
+  "70010000142573": {
+    "nsuid": "70010000142573",
+    "name": "Vacation Wonders Hidden Quest Collector's Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001425736c26359ef40c11f1bf911b62cc81c2ac/1550244c8b9fc79ff4f5f2eca17143e5/74ada3e7ad24decc94d07bfb17a40aff856c13d7cdbba5dd479b048bb2620ae7.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-10"
+  },
+  "70010000138171": {
+    "nsuid": "70010000138171",
+    "name": "Ravenswatch - Nintendo Switch 2 Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138171b0a248cff40c11f1a23da3e8622b53ff/26b7b6191c74996d392c9ed7bbab4167/0add9b24bf0fa705568384ea5879dd103c29555cbd69a752e239e23809bc1f33.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2026-12-10"
   }
 }
