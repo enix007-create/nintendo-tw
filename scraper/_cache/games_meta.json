@@ -38107,8 +38107,10 @@
     "nsuid": "70010000134493",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000134493707562f1f8c311f1b7f8f97e5718eeb3/709a3d648f1903c16d9b4e371eac618b/1bb6a61e630761051a5c1b20e399e3a8cebe03f0099db0b74fad503bcdfbec1b.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000139309": {
     "nsuid": "70010000139309",
@@ -38353,5 +38355,14 @@
     "name": "",
     "cover_url": "",
     "hk_checked": true
+  },
+  "70010000146194": {
+    "nsuid": "70010000146194",
+    "name": "小小港灣 Nintendo Switch 2 Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001461948082c10bf8c311f1b892c5bc6a2e5628/421e45eea1e8fb6f3bd4023c0312edc1/d557c39326e3d4598a916cd9540b036a1908d0df060a213fb128f88d09564513.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2027-01-14"
   }
 }
