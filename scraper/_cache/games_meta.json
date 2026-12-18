@@ -38188,8 +38188,10 @@
     "nsuid": "70010000132722",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000132722781c5674f98c11f1a62aa91ef9187bcf/e7fb14fb380c65209f986416e6b76ed1/cd9296a7376fe4dbf8bb96513cbe364eec0bab1fd27917ced1c97c6ccbdd2e42.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000120593": {
     "nsuid": "70010000120593",
@@ -38212,30 +38214,42 @@
   "70010000125236": {
     "nsuid": "70010000125236",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Delve Survivors™: A Dungeon Roguelike",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000125236eccb8ee7f98c11f18ad8f73f1181027f/39e2fd4482f00a1344ce90fc5d56cd21/0c149842fece40ffbbbf88c932cecc42116f10528198e61293fdc32ec7648632.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2027-01-21"
   },
   "70010000125684": {
     "nsuid": "70010000125684",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000125684a6a45c1ef98c11f1a7fc119aff061f72/bebc39a5118105b000ed02d17b5959c4/e2d9808859d3a90d2b822056d44c5f64fdf0be535c35cb94c04c39cf8faf57f7.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000123005": {
     "nsuid": "70010000123005",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Formula Racing Pro 2027",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000123005ade721faf98c11f1a8c99bd5cbac225f/d69167913940b02c8715eece427371be/605c705c1f063610f467fdf388e1ebac6f22f8392f5b513d76e5f6e9fb407873.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000082221": {
     "nsuid": "70010000082221",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000008222166114d47f98c11f18bddf73f1181027f/ee02ba8e1d812bd091a5009cfb380b11/4662308deb7042f4ee9b8f78b02696dfae32be47ba5c65e4f95e3afe7a0c107f.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000130604": {
     "nsuid": "70010000130604",
@@ -38247,23 +38261,33 @@
   "70010000118341": {
     "nsuid": "70010000118341",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Football Legends 2026",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000011834173405988f98c11f186a6650f3ba2f74f/b1d66014d920281966f37ac99d490096/34aabe7d371913c636a7c10a7a31e21bd24e947d0880e26be2fe0225a908c6b8.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000128007": {
     "nsuid": "70010000128007",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Arcade Archives RIDGE RACER 2",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001280078d434b4ff98c11f1a21a9bd5cbac225f/2a9b570c0a6d00fd3ea1eaa87cc16d1b/ce5ca006195b3979edee9405a3cba47b6ac22724a27d3548935fbc6c9679b1a2.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-17"
   },
   "70010000128013": {
     "nsuid": "70010000128013",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Arcade Archives 2 RIDGE RACER 2",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000128013d5517ac6f98c11f1832e3b082c00b8f8/52e65214d088d35ff33507c125a43c34/fa2a554fdfa488ef45f56797e6a2c21f7331ca97961c9e0cecc33a145d4b3632.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-17"
   },
   "70010000128193": {
     "nsuid": "70010000128193",
@@ -38303,9 +38327,12 @@
   "70010000133891": {
     "nsuid": "70010000133891",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "ROCKMAN: Dual Override",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000133891e07ef4c0f9a611f194e2fdf6213134a2/3e1bbd35e83473f5308e9e5af521fdcf/c22db7f3fca6cab2b8b2560116d0cc6b1171de2731dbf533fc4617f5f987909d.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2027-04-23"
   },
   "70010000086740": {
     "nsuid": "70010000086740",
@@ -38318,15 +38345,21 @@
     "nsuid": "70010000125288",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000125288a8d89a90f98c11f18c6bed7bffa7d2f9/40a4869dceffdc87ab729ecfec641299/5ab7a1ceb910df2a80d56c116b7f8083f9f74ce6f5860be00e22644822f7365d.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000116863": {
     "nsuid": "70010000116863",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "ROCKMAN: Dual Override",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000116863d82bab2ff9a611f196223132c8a8d7e3/7457a2206e0f2bd6376fb5b9fda472db/c22db7f3fca6cab2b8b2560116d0cc6b1171de2731dbf533fc4617f5f987909d.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2027-04-23"
   },
   "70010000116872": {
     "nsuid": "70010000116872",
@@ -38376,7 +38409,329 @@
     "nsuid": "70010000060557",
     "platform": "Switch",
     "name": "",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000006055754fea554f9c811f1bb3e898cb0f3fee2/bb5255d6a2f2c21e594352d6f40602e2/03ca92a8dfccafa0b11b3c9120bedb5d57495133aa7701d6fc980fc944727ea4.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
+  },
+  "70010000146999": {
+    "nsuid": "70010000146999",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146999dd697a3df98c11f1b6d7f73f1181027f/b3be47aa2c1e10cd3e9f1ac4ee8169fa/154e07d5b4b7ad3de3d0a14270fe833bf011c1de1ae9a734a07669de148a9142.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "IROMIZU",
+    "hk_checked": true
+  },
+  "70010000135931": {
+    "nsuid": "70010000135931",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000135931c33770c8f98c11f1b33def718e3ece7f/5d250539c0ef4c914ead12911d7fa903/b537899866ddcae194521d20e9c8320aecdf5edd94189cc5f2a1b687d0333285.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "斷正真兇 ─ 偵探查理和復仇者森",
+    "hk_checked": true
+  },
+  "70010000143718": {
+    "nsuid": "70010000143718",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143718e0568f42f98c11f18a75119aff061f72/eb365d5fa84b76f550cc6b660d0efe54/2a05ac695c8a593c0fc97b316600ad82a1bbb1f3a3e16b22eb6e5aad50fd3dc8.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "巫女抽卡模擬器",
+    "hk_checked": true
+  },
+  "70010000141988": {
+    "nsuid": "70010000141988",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141988f395364ef98c11f1a521650f3ba2f74f/44b1a3383f88d47a69efa4487ac7a49a/328c4392f859050ce2e7fc253d51785a005e5b0d6a3a4bfc66aede747c42ebf8.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Lumi：霧中的貓",
+    "hk_checked": true
+  },
+  "70010000143759": {
+    "nsuid": "70010000143759",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143759ce01162bf98c11f19149ed7bffa7d2f9/f2a9a5b30191b28ace59dd8d2934a4a5/6526f27504b01b8e2ee01caa45749b47ad9a7646b5224f82b20c8a4eaac0ca83.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "TORI GAME",
+    "hk_checked": true
+  },
+  "70010000138147": {
+    "nsuid": "70010000138147",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138147aef80ba3f98c11f1b7023b082c00b8f8/e564be68e21d42e572ca7282504efbe7/ad4d02d9c309a24776a0f07bda11e4c2f4730bdcf3bc022a9af1a852cec6fb64.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Pixel Snake Classic",
+    "hk_checked": true
+  },
+  "70010000141566": {
+    "nsuid": "70010000141566",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141566c2849ecbf98c11f1953fa91ef9187bcf/7649fe4a06b84bcdcda3ce70996a0fc1/ae04ecc5d7747c05bbe54695e34f1b97f2986ec8ba60563c738315613d9068a6.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Impossible Draw",
+    "hk_checked": true
+  },
+  "70010000138105": {
+    "nsuid": "70010000138105",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138105af42affcf98c11f18cd7f73f1181027f/b2337581efda161d8095a582c0b4b1ee/f068bc752d759a1ef0cc33f6d1d1b49c53932123cdf389d94cefa0935cc34ea2.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Magic Canvas: Coloring Book",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000145706": {
+    "nsuid": "70010000145706",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000145706e6a1fb06f98c11f19601119aff061f72/0cb43be6b262a631169aee7749aa9925/621a06a951b62d95ecd8d07aaf1d12644a333255221c8e005427aa8e290ed55c.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Find The Needle: Haystack Hunt",
+    "hk_checked": true
+  },
+  "70010000140981": {
+    "nsuid": "70010000140981",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140981ddd2c09ff98c11f1ac39ef718e3ece7f/ba4b0b814e710ec738dfdf4471341720/f09cf76f0d6f8a478138c0fb7ec36a0ab0d7f90b770686a52c0add2390e6436b.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "DripAndDraw",
+    "hk_checked": true
+  },
+  "70010000138950": {
+    "nsuid": "70010000138950",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138950be5b19b1f98c11f1ae0403a6250bf612/53c42a4b84aab87cd1f48acc8a93bf43/6541c67fe0d336074e4dc98384689a5a33d96d46450075bcd9fd8104a79bffc8.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Alaska Trucker: Cold Frontier",
+    "hk_checked": true
+  },
+  "70010000143297": {
+    "nsuid": "70010000143297",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143297c4c8c03cf98c11f1aec63b082c00b8f8/8ae0ac56fa81f656f0a15a3523c442ac/29abaa4c6d70522fc014bfe9d56d3c697fcfcb0960a36b1ee9f3862441f73cab.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "獨佔大姊姊！？兔女郎美女的轉轉拼圖",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000138123": {
+    "nsuid": "70010000138123",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138123c8c86ac5f98c11f1b4c6ed7bffa7d2f9/0ff231884c59c69670702e42b0cb56ce/26b11873a919026e0b00b01730100eda43281dc9f8852f111aa3ea6512acb12e.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Flappy Dino",
+    "hk_checked": true
+  },
+  "70010000140749": {
+    "nsuid": "70010000140749",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001407491b219ed6f98d11f1b721f73f1181027f/8529c801fa0319fc4a4efc261b115257/4a4a21e2756b6e4c87c23b78246cfe8468c50c5920e26111e159c9dce9da9e62.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Paper Train: Rush",
+    "hk_checked": true
+  },
+  "70010000138117": {
+    "nsuid": "70010000138117",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138117bc802529f98c11f1868ca91ef9187bcf/041a7d2a59683feb6244bbfd4dcabfd7/47cc5c510bb139a6d00caf44eee2669974a4a1d33dbcba33b2a334466bc25862.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Kids Corner: Jigsaw Puzzle",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000138464": {
+    "nsuid": "70010000138464",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138464b35f9e9bf98c11f1918a9bd5cbac225f/3456328de63b59173b0695ed4216f752/15132c02d1f439b44bf086d5e71ce4a86a99063d204e030e95f4ffb84cc9437d.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Smash Buddies Tennis",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000143145": {
+    "nsuid": "70010000143145",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143145f7aca356f98c11f1853ced7bffa7d2f9/25b0e0c0e1a3f240714c0a308ccd267f/ce7d193564baf0f57f0e4b39f65fcf6f24f601caa02e5926da982bcfb4e49f48.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "與美麗老婆的 幸福新婚生活 ：甜蜜日常拼圖",
+    "name_source": "tw_search",
+    "release_date": "2026-12-24"
+  },
+  "70010000139118": {
+    "nsuid": "70010000139118",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000139118d5037c35f98c11f1ba80119aff061f72/c5e559d1f93190282c8027cab21e9e7a/09766e55a35cf8097ff6ec1e9b1fff39c0b53a305353896d9c92890f43fbda0f.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Pet Groomer: Puppy Spa",
+    "hk_checked": true
+  },
+  "70010000141051": {
+    "nsuid": "70010000141051",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141051b3387500f98c11f1aab5ef718e3ece7f/3a11361e9e4357f5ccbbeff2d30d22f6/52f5d7f52caf24be24cbdc1115524d37a1b44df8a5b147b92fb6b01db4ae3a9c.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "WTF冬季運動會：動漫滑雪女孩大暴走 (WTF Winter Games: Anime Ski Girls Gone Wild)",
+    "hk_checked": true
+  },
+  "70010000141068": {
+    "nsuid": "70010000141068",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014106814b109e6f98d11f1b9f63b082c00b8f8/4116f551e0cc71fc1e732201eb49def1/72529b4e5bb5b916898cf1ab8e1cb4afc23bc52b1dd434db4ce6009d48f777a7.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "WTF冬季運動會：動漫滑雪型男大暴走 (WTF Winter Games: Anime Ski Boys Gone Wild)",
+    "hk_checked": true
+  },
+  "70010000143066": {
+    "nsuid": "70010000143066",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143066d6d0beb9f98c11f1bb29f1729075250e/a53a51154a61621bd64da2eb0cc049f7/045303990509d5dc74a0b3364629f2e941fc64579a4e8e06af1d3f25eaff75df.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Plushy Valley",
+    "hk_checked": true
+  },
+  "70010000144154": {
+    "nsuid": "70010000144154",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000144154d8947d04f98c11f18ac8ef718e3ece7f/21693be11eb7579946db770c365fa531/99e89fcda937f5d2ce0013776abe8e3283f4db0d7c03ea07a0ae7ecdadcda2b0.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Palisade Provisions",
+    "hk_checked": true
+  },
+  "70010000141386": {
+    "nsuid": "70010000141386",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141386d7e16dfbf98c11f1a7c7a91ef9187bcf/a99d4d7fbabc2addfdd0608b67566116/b05d8bb14e560ea3431629215dd4d2e35486dff1771df30a368fea366fec0f60.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Paddle Trouble",
+    "hk_checked": true
+  },
+  "70010000136848": {
+    "nsuid": "70010000136848",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000136848b81ba4cdf98c11f186b3f1729075250e/9dae5b6a8addf97952257185cb6c46e9/da19ec3f60d38611945458e6f1548b9c82b913181df21833311315f706227d03.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "節奏旅社",
+    "name_source": "tw_search",
+    "release_date": "2027-01-21"
+  },
+  "70010000140533": {
+    "nsuid": "70010000140533",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140533e182e09cf98c11f19531650f3ba2f74f/1e2954af7d25b24bb77602479a98cc03/f6c2a107d54ba3f57af6f1a1b7759c20e61f3fa09462ed974a2345f5abc312b5.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Find My Frogs: Branches",
+    "hk_checked": true
+  },
+  "70010000136835": {
+    "nsuid": "70010000136835",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000136835db591364f98c11f1a4d5650f3ba2f74f/92fa129ce67b4de98d0e4c542ff1dffe/b37660d5882d35dafd123b72265654016d887dbf3eb0f196a1a7db60fe59e08b.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "One King is Enough",
+    "hk_checked": true
+  },
+  "70010000137456": {
+    "nsuid": "70010000137456",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000137456158a0ce2fa5611f1a8dd110b0e438489/9db6eac3697823ad3e404636ae362d07/e295cb073da54b1d185f8f64cd227599960b33bf4959d70a5623355917cf53bf.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "殊途落幕 ─蝶華的鳥籠─",
+    "hk_checked": true
+  },
+  "70010000145016": {
+    "nsuid": "70010000145016",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000145016e644d455f98c11f1afc2f1729075250e/ea4b383c0f11a49f6c60dff5ccbed5e3/599a7f8d3bd8c62fcf4284fe9126cab15f04dc25d4e539fa14a4d54653dd6a00.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Lancealot",
+    "hk_checked": true
+  },
+  "70010000118749": {
+    "nsuid": "70010000118749",
+    "platform": "Switch",
+    "name": "",
     "cover_url": "",
     "hk_checked": true
+  },
+  "70010000122584": {
+    "nsuid": "70010000122584",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000123136": {
+    "nsuid": "70010000123136",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000127886": {
+    "nsuid": "70010000127886",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000128466": {
+    "nsuid": "70010000128466",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000142409": {
+    "nsuid": "70010000142409",
+    "name": "Dark Fantasy Girls 3",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142409ce6c99eef98c11f1bcb0f1729075250e/6e8978754a0b42a4c8efa520a5b6abdb/02b5d1e6122607c2bb43fa8844529d28e3ac9bbcc6e7cd3faa40b594af1f6c3c.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-17"
+  },
+  "70010000140331": {
+    "nsuid": "70010000140331",
+    "name": "Delve Survivors™: A Dungeon Roguelike",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140331ae399fadf98c11f1ad04ed7bffa7d2f9/fe13a57f81c45d4565ed55d95d7e969a/0c149842fece40ffbbbf88c932cecc42116f10528198e61293fdc32ec7648632.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2027-01-21"
+  },
+  "70010000146121": {
+    "nsuid": "70010000146121",
+    "name": "Alter Age - Nintendo Switch 2 Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146121f4ae7e0ff98c11f1a91ba91ef9187bcf/e0f2851cc2c8c859688c920deea41ebc/87becf18705386198fc7b8a3c5cac7c57fa64a3a5c771aeb7bd97b2d5e3e90dc.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2026-12-17"
   }
 }
