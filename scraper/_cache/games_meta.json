@@ -38313,9 +38313,13 @@
   "70010000111706": {
     "nsuid": "70010000111706",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "浮島防線 (Islets Defense)",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001117063f1244c8fd7a11f188bea9b7dfe4aff1/a345c6d331df0c85b0a1b0fd8886e710/6b4fd3f3ddbd775e91e2fa4d2b0f13dec096185131675293822d36f2ea88851b.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name_source": "tw_search",
+    "release_date": "2027-02-18"
   },
   "70010000133507": {
     "nsuid": "70010000133507",
@@ -38803,5 +38807,43 @@
     "name": "",
     "cover_url": "",
     "hk_checked": true
+  },
+  "70010000146601": {
+    "nsuid": "70010000146601",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014660156c42883fe4311f19c5c39f17f4ad615/d36a6be1eb2201edef9662dde7133551/2ac896112029315e4951f902969c50421b0ddb805fba0d731f1f2da1e2ac8066.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "hk_checked": true
+  },
+  "70010000126576": {
+    "nsuid": "70010000126576",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000126580": {
+    "nsuid": "70010000126580",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000134063": {
+    "nsuid": "70010000134063",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000144549": {
+    "nsuid": "70010000144549",
+    "name": "Franchise Tycoon",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001445499336f0f7fd7a11f1a3c5652b37d62fac/f213c130acc1be564428886767dc591a/e1364abb11e947b0afea0462b81b504db3b5e230cf0e22224a9881e1423ae8ab.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-22"
   }
 }
