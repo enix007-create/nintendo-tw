@@ -38100,8 +38100,10 @@
     "nsuid": "70010000105409",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000010540983afb846ff0c11f182ffc1b0345335e3/673da281b7d8ebcff0cf205c8046d0b1/9caa2c96069590099f287e9617d03eb167e3845f8ca80eb784dc4b83716f0180.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000134493": {
     "nsuid": "70010000134493",
@@ -38680,22 +38682,30 @@
     "nsuid": "70010000118749",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000118749a233f483ff0c11f1bf5afd848b975b73/c2d59a83571ef3d77663aaf46f6905d0/7b3774ee380239a43ab12a5807512d52290be91fc48a40ecad1be50a4e432250.jpeg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000122584": {
     "nsuid": "70010000122584",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Hentai Protocol: Final Exam",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000122584c197b85bff0c11f19acfc1b0345335e3/e0ecb58178a3cd03d9ff1d59eef2e6b0/1e718a04f058719bd7b6c6a0ba03d037423f5f771a4d3ee6e9f12199c085944e.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000123136": {
     "nsuid": "70010000123136",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Spikeball Smash",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000012313658d0f157ff2f11f1ae05b7790b8321cd/cbdcc0d9c32e64c26afa0637844aaf28/32c10600eee94cd190a5f75616e8e8b0fd7f61f7b5ddbe15c1fc5fb0189f7c56.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000127886": {
     "nsuid": "70010000127886",
@@ -38749,22 +38759,29 @@
     "nsuid": "70010000115738",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000115738beb68822ff0c11f191bb63517f486d4a/340fc8580c326c2ce6f8919ada58395d/3913d3fed4edcabab7e4156fe8c2196db2b9ff2a325d9b8f58629fa8b0c38887.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000128256": {
     "nsuid": "70010000128256",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Console Archives RAIDEN DX",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001282569b3764d8ff0c11f1b0be09c682dcd3ac/48097a3c1f8f07cd896ef6de767484b0/d7bbe6da4000b0d859451861853ad2615a16f4edc91096fd52b5f8ce59e94728.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000118973": {
     "nsuid": "70010000118973",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000118973a7c59629ff0c11f1b405c1b0345335e3/ec21c5f176942011514cfde7be5b9128/c94fae06103a73dfcd7da66544fca1d54bdd910f5fdb139176a1366efebfb3c5.jpeg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000119773": {
     "nsuid": "70010000119773",
@@ -38783,30 +38800,41 @@
   "70010000126433": {
     "nsuid": "70010000126433",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Arcade Archives GAIAPOLIS",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000126433c7e18a3fff0c11f192c70f9d200649e7/16ec04e9fba726d93394a3414f2ff1fd/3421773c172b09a6bf2812dda37c78330757b1d49081a239ffcc37a84531a1c1.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000126439": {
     "nsuid": "70010000126439",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Arcade Archives 2 GAIAPOLIS",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000012643997970863ff0c11f1b5ce0f9d200649e7/34d73057153c57b2ed40887064c7237e/7d1cc89bbb14557d737ddec35153244a9466f2e64e65e54f8bc8f3efcf43b3cd.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000130338": {
     "nsuid": "70010000130338",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001303385ae843c2ff2f11f1b97755a978fda3b2/227b7d15793c52752edf21e7e358303d/40fb35cfcb6ed1dc753e68dbf28ca5213c3ce1f813f9065a7da8dc264e766d44.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000122838": {
     "nsuid": "70010000122838",
     "platform": "Switch",
-    "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "name": "Wobbly Life - Nintendo Switch 2 Edition",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000122838d713e72eff0c11f19799c1b0345335e3/f2734b41d9856909dc90d82ea6bd1a60/507a479dfb2700f3fffa75de6371666e3ade9be190dc9104d45ca4e234ef4b9f.jpg?w=400&fm=webp",
+    "hk_checked": true,
+    "name_source": "tw_search",
+    "cover_source": "tw_search",
+    "release_date": "2026-12-24"
   },
   "70010000146601": {
     "nsuid": "70010000146601",
@@ -38834,8 +38862,10 @@
     "nsuid": "70010000134063",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000134063bbf9e7efff0c11f1a50909c682dcd3ac/50b1d1cf7a894f828c27fead0d74b8c5/d45ab8525a6729df32fb3b8ccc499d00190fc137a57448828c3e1876acc6463d.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000144549": {
     "nsuid": "70010000144549",
@@ -38845,5 +38875,173 @@
     "cover_source": "tw_search",
     "platform": "Switch",
     "release_date": "2026-12-22"
+  },
+  "70010000147589": {
+    "nsuid": "70010000147589",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000147589ed3b1df2ff0c11f1955009c682dcd3ac/d12c79521fba5c15c2b0105cb3ac027f/07efa25a65c7cfd10ac8093b35e2219abd6d38c375ec81d1d252616f2e775853.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Toy Machines: Playroom Rally",
+    "hk_checked": true
+  },
+  "70010000145424": {
+    "nsuid": "70010000145424",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000145424bc4ef28bff0c11f1b45c97fff95c1ccc/194f63cf5597e4249a91fc7c8a14a643/e1f59b8247921132e3dec0dcb0424c9a2b706aa88a54283bf7294be2b5197816.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Make it! Steak",
+    "hk_checked": true
+  },
+  "70010000144478": {
+    "nsuid": "70010000144478",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000144478e90539a3ff0c11f18287375b52618cac/153a8214cb849cb9613d3a8ce8498be4/863b90b70403efafd1edc448feae4120649b525964bc7db9123e5b2ef9f4818c.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "赫爾的海底都市計畫(Helle's Undersea City Project)",
+    "hk_checked": true
+  },
+  "70010000143999": {
+    "nsuid": "70010000143999",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143999e2b716fbff0c11f1b60a738d7399afb6/f152a99397a519dd58aaef4c438d219f/d50edb2a1cbb5200224a4ccaec18ef2729c811034d708d614967605bd10e0f3b.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Duck Flood",
+    "hk_checked": true
+  },
+  "70010000138579": {
+    "nsuid": "70010000138579",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000138579b055dd74ff0c11f19f1d97fff95c1ccc/5a73b9bc5a3453b2e84ff28b1c62f5f5/b654daf672859e3db93aa53aea623d7573fb6f46e60f80388fd751b8e8cc5397.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Misremember: Spot The Difference",
+    "hk_checked": true
+  },
+  "70010000146917": {
+    "nsuid": "70010000146917",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146917f810ab3cff0c11f1a839738d7399afb6/a969ff893016c77dc93f653c53e7185d/b91a714e7fddc2a8b7a2a5fc553740c43b9193a6627ace34ef9c6174b4a62f59.jpg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "Soulburst Survivors: Slayer of the Demons",
+    "hk_checked": true
+  },
+  "70010000145363": {
+    "nsuid": "70010000145363",
+    "platform": "Switch",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000145363f3c63d4fff0c11f19375956c3f940109/e4460da76b4832a752ef44773baca8aa/12cc49b78e813dcc88b4058bedc7fb37ced05cf5fef2a346113ea46ae4cada98.jpeg",
+    "cover_source": "catalog",
+    "from_catalog": true,
+    "name": "感謝你的投遞",
+    "name_source": "tw_search",
+    "release_date": "2027-03-11"
+  },
+  "70010000115087": {
+    "nsuid": "70010000115087",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000105120": {
+    "nsuid": "70010000105120",
+    "platform": "Switch",
+    "name": "",
+    "cover_url": "",
+    "hk_checked": true
+  },
+  "70010000146375": {
+    "nsuid": "70010000146375",
+    "name": "A Million Under the Dragon",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014637521769e50ff0d11f1af5905f27714b2f3/c590741548e9444c628d4832985d5f37/c3d1692e73a5ada482f1ef4f1f48fb0bd02e5578fb8bf629cf138f69af92ce10.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000142415": {
+    "nsuid": "70010000142415",
+    "name": "Dark Fantasy Girls 4",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014241513bf2d0aff0d11f1a17709c682dcd3ac/0d5fb80b1b8acaff74082a2eab449c81/997360c4278035899b9a495539a6f90e74832e6474fb0efe4215c865b223b848.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000146806": {
+    "nsuid": "70010000146806",
+    "name": "Football",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146806f4a7d6c0ff0c11f1af97dbb07d86ff14/3ee477a158ca591abf503124be716939/c900a49f93d7dad9c9ff9544747fdcc421a90c9f0584fe1afd98d46c01c9ae59.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000143159": {
+    "nsuid": "70010000143159",
+    "name": "幽靈戰爭(Ghost Warfare)",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143159c9ecaa50ff0c11f1aa3bcb7dbdd20c81/9c1d841299ee01f8feb8b537200040bc/421217af9e811ea4beafb729b76f7f6fe4af0b569f57d8e5dba5a85b4bca718c.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000143095": {
+    "nsuid": "70010000143095",
+    "name": "類 Rogue 日期 -英雄迴響- (Rogue Days -Hero Echo-)",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000143095f20e7633ff0c11f18a82375b52618cac/041c451f749d5d36b3ba1361832e5bb6/1cc921f32e3b3ec67600ebe76ec8819968cff6f09c7f4a7067537f5976461616.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000140909": {
+    "nsuid": "70010000140909",
+    "name": "Hentai Puzzle Club 2",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100001409099e1beb16ff0c11f1bf250f9d200649e7/a5a9e35216ea7c92a45d636148633d83/9a9ebe3912bc580cafbaa82d0da393dff812a2ccf42e4c16e6c0c9a0d66fca6d.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000141243": {
+    "nsuid": "70010000141243",
+    "name": "RPG-ish ADV A HERO's WAY",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141243ed901e10ff0c11f1adb8738d7399afb6/f35d653fcc062643776f2beb23cefe9b/70d594d1ac46a2d7d71614a4e93884a2c85ad01c8d6091c66fe3ab5cc9e2daa8.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000142065": {
+    "nsuid": "70010000142065",
+    "name": "Doctor in Space",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000142065f3ab2701ff0c11f19fedfd848b975b73/9ac1ac5f391eabd0e5874871f7e3451c/a8c27055daeaf072a2069e81a08697e4250ac067534832e833b76b7dfb360082.jpeg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000146900": {
+    "nsuid": "70010000146900",
+    "name": "Space Defender: Frontier Squadron",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000146900b7097c47ff0c11f1ad53738d7399afb6/e54299468da4825f0425101939ab1f54/6029c91e80afcf399152b4b19d5983f2cec24996791390fee2cce3b9690a2baa.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
+  },
+  "70010000142338": {
+    "nsuid": "70010000142338",
+    "name": "貓娘幻想：夜誓言",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/7001000014233820c2cc27ff0d11f1b7c463517f486d4a/17a6e2440a2dcafec582fba0c404a8dd/93c4bfc5ce651a3f110bba228b5b8ab3d7ab379bd0e292043863c861c1c9280f.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-24"
   }
 }
