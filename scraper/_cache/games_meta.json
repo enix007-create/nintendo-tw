@@ -38752,8 +38752,10 @@
     "nsuid": "70010000092537",
     "platform": "Switch",
     "name": "",
-    "cover_url": "",
-    "hk_checked": true
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/700100000925370c286171023111f28e5f8f9824b484d5/09d3a2df742e6547f4acd067069a6616/c68daa7a3dfa4dd4373d80d888f769408717d2680fa2ec5eba902f78b60bace7.jpg",
+    "hk_checked": true,
+    "cover_source": "catalog",
+    "from_catalog": true
   },
   "70010000115738": {
     "nsuid": "70010000115738",
@@ -39043,5 +39045,23 @@
     "cover_source": "tw_search",
     "platform": "Switch",
     "release_date": "2026-12-24"
+  },
+  "70010000149112": {
+    "nsuid": "70010000149112",
+    "name": "節奏醫生 (Rhythm Doctor) - Nintendo Switch 2 Edition",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000149112baf11ecbffd511f19781812d120b4374/60d5b180f53b3dcb87350a585659b910/afcf133c08d7966ef695129b99d5c6f101c67bf9c5ef9e8f3656f8aeade20762.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch 2",
+    "release_date": "2026-12-25"
+  },
+  "70010000147610": {
+    "nsuid": "70010000147610",
+    "name": "節奏醫生 (Rhythm Doctor)",
+    "name_source": "tw_search",
+    "cover_url": "https://images.ctfassets.net/o5v89n4kg6h4/70010000147610dec57c62ffd511f1af42e36cc9f46b2f/d01bfd9712413a8d71f51a2dc7dde956/a0c9d42c8131c910874a145cc9d49aaae76c5c5403c3b2576168ab7f5b25c950.jpg?w=400&fm=webp",
+    "cover_source": "tw_search",
+    "platform": "Switch",
+    "release_date": "2026-12-25"
   }
 }
